@@ -1,1 +1,7 @@
-Welcome to the inv3_marlin wiki!
+| command    | content              |
+|:----------:|:--------------------:| 
+| M720       | スクリュー停止        | 
+| M721 XXX   | 密度(ρ)指定          | 
+| M722 XXX   | 吐出幅(W)指定        | 
+| M723 XXX   | 吐出高さ(H)指定      | 
+
